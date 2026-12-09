@@ -1,0 +1,151 @@
+# Pokémon Aurelith
+
+**Kanto, Johto and Hoenn in one adventure for the Game Boy Advance.**
+
+Pokémon Aurelith is a GBA ROM hack for everyone who grew up with the first three
+generations of Pokémon and would love to play them again the way they remember them.
+Over the years the series has added many new features; Aurelith goes back to the
+origins, with the original Pokémon and the mechanics of the Game Boy Advance era.
+
+It is also for everyone who **never managed to complete the Pokédex**: in Aurelith all
+386 Pokémon will be obtainable in single player, without trading.
+
+> **The game is in development.** Test builds exist, but the game is not finished yet.
+> Bug reports and suggestions are welcome: see [How to help](#how-to-help).
+
+**[⬇️ Download the latest version](https://github.com/MaxElKeon/Pokemon-Aurelith/releases/latest)** ·
+**[📖 The story](STORY.md)** ·
+**[🐞 Report a bug](https://github.com/MaxElKeon/Pokemon-Aurelith/issues/new/choose)**
+
+<p align="center">
+  <img src="screenshots/red.png" alt="Red receives his first Pokémon in Prof. Oak's lab" width="32%">
+  <img src="screenshots/silver.png" alt="Silver recognises you in New Bark Town" width="32%">
+  <img src="screenshots/reporters-1.png" alt="Reporters waiting for you in Littleroot Town" width="32%">
+</p>
+
+---
+
+## Why this game
+
+Anyone who played Red and Blue, Gold and Silver, and Ruby, Sapphire and Emerald
+remembers a Pokémon made of a few clear rules, 386 creatures and three regions to
+explore. Aurelith was born to go back there: no Pokémon beyond the third generation,
+just the three regions of the GBA era joined in a single save file.
+
+Back then, completing the Pokédex meant owning several cartridges and having a friend
+with a link cable. Here every species can be found in one game. Trading is still
+recommended, because it speeds things up a lot: 386 Pokémon are quite a few!
+
+---
+
+## Features
+
+- **Three regions in one ROM:** Kanto (with the Sevii Islands), Johto and Hoenn,
+  played one after the other.
+- **The 386 Pokémon of Pokémon Emerald**, with the same numbering and no added species.
+- **A Pokédex you can complete in single player**, with link trades as an extra help.
+- **Third-generation mechanics**, without the additions of later games.
+- **The original stories:** FireRed and LeafGreen in Kanto, Gold and Silver in Johto,
+  Emerald in Hoenn, tied together by a new common storyline.
+- **24 badges, 8 per region**, with maps, Pokédex and PokéGear that follow the region
+  you are in.
+- **Connected regions:** you can walk from Johto to Kanto through the gate between
+  Route 26 and Route 22, or take the boat between New Bark Town and Pallet Town.
+- **PC storage shared by all three regions:** your Pokémon follow you everywhere and
+  you can explore every region with your favourites.
+- **Regional gyms:** the only restriction is on the gyms of Johto and Hoenn, which only
+  accept Pokémon caught in their own region, and on the League, only the first time you
+  challenge it. In every region you build a new team, without leaving your old
+  partners behind for everything else.
+- **Options at the start of a new game** to play like on the third generation:
+  third-generation moves, no Fairy type, original abilities.
+
+---
+
+## The story
+
+The plot follows the three original games very closely. If you know FireRed, Gold and
+Silver, and Emerald, you will find the same places, the same rivals and the same
+events. **Don't expect the story to be turned upside down.**
+
+What is new is a **common storyline** that ties the three regions into one story.
+
+### One story, a few weeks long
+
+The main difference is time. In the original games three years pass between the
+adventures in Kanto and Johto. Here the events of the three regions happen **a few
+weeks apart**:
+
+- when you reach Johto, Team Rocket has only just disbanded, because you just
+  defeated it in Kanto;
+- the people you have met remember you;
+- your fame follows you into the next region.
+
+### Your journey
+
+You are a young trainer from **New Bark Town**, in Johto. Professors Oak, Elm and Birch
+are working together on the **National Pokédex** and need a trainer who can travel
+through every region. Prof. Elm suggests you.
+
+1. **Kanto.** The professors' sailor takes you from New Bark Town to Pallet Town. There
+   you receive your first Pokémon from Prof. Oak and face Blue, Team Rocket and the
+   League. At your side grows **Red**, a shy boy from Pallet Town who will become a
+   legend.
+2. **Johto.** Back home, you start again from New Bark Town with a new partner, as in
+   Gold and Silver. Team Rocket wants to rise again, and a rival, **Silver**, has more
+   than one reason to hate you.
+3. **Hoenn.** Your father is Norman, the new Petalburg City Gym Leader. You move to
+   Littleroot Town with your mother, meet Prof. Birch, Team Magma and Team Aqua, as in
+   Emerald.
+
+After the last League, the three stories come to an end together, up to the summit of
+Mt. Silver.
+
+The whole story, region by region, with screenshots, is in **[STORY.md](STORY.md)**
+(spoilers!).
+
+---
+
+## How to play
+
+1. Get a clean ROM of **Pokémon Emerald (USA, Europe)**. The ROM is not included and
+   must be obtained legally. You can check it with its SHA-1:
+   `f3ae088181bf583e55daf962a92bb46f4f1d07b7`
+2. Download the `.ups` patch of the
+   [latest version](https://github.com/MaxElKeon/Pokemon-Aurelith/releases/latest).
+3. Apply the patch to the ROM, for example with the free online tool
+   [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/): choose the ROM, choose
+   the `.ups` file and download the patched game.
+4. Play it on any GBA emulator or flash cart.
+
+The game text is in English. Start a new game with every new test version: saves may
+not be compatible between versions.
+
+---
+
+## How to help
+
+- **Found a bug?** Open a
+  [bug report](https://github.com/MaxElKeon/Pokemon-Aurelith/issues/new/choose).
+- **Have an idea?** Open a suggestion in the same place.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) to see what to include in a report.
+
+---
+
+## Credits
+
+Aurelith is a non-profit fan project, not affiliated with Nintendo, Game Freak or The
+Pokémon Company. Pokémon and all related names are trademarks of their respective
+owners.
+
+The game is built on open-source community projects, whom we thank:
+
+- [pret's **pokeemerald**](https://github.com/pret/pokeemerald), the decompilation of
+  Pokémon Emerald;
+- [RHH's **pokeemerald-expansion**](https://github.com/rh-hideout/pokeemerald-expansion);
+- [resetes12's **Modern Emerald**](https://github.com/resetes12/pokeemerald);
+- **pokemonHnS-expansion** (Pokémon Heart & Soul), the source of the Johto region and
+  its story.
+
+The full list is in [CREDITS.md](CREDITS.md).
