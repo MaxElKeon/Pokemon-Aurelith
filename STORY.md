@@ -66,10 +66,19 @@ by step, a real trainer:
 - **Viridian Forest.** Red can't catch anything: if he throws a Poké Ball straight
   away the Pokémon breaks free, if he attacks it faints. You help him weaken a wild
   Pikachu, and Red catches it. It is his first moment of pride.
+
+<p align="center">
+  <img src="screenshots/forest-throw.png" alt="Red throws his Poké Ball at Pikachu" width="49%">
+  <img src="screenshots/forest-pikachu.png" alt="Red has caught his Pikachu" width="49%">
+</p>
+
 - **Mt. Moon.** Red hides in the fossil room while you fight Team Rocket alone. His legs
   wouldn't move. Ashamed, he promises to get stronger.
 - **Pokémon Tower.** Red says he isn't scared and offers to climb together. Then a
   Gastly cries out, he screams, and runs away.
+
+<p align="center"><img src="screenshots/tower.png" alt="Red at the entrance of Pokémon Tower" width="480"></p>
+
 - **Rocket Hideout.** When you open the stairs behind the poster in the Game Corner, Red
   goes down first, determined to prove he's not a scared child anymore. He reaches
   Giovanni and loses. You beat Giovanni, and Red promises he will never run away again.
@@ -171,6 +180,9 @@ changes:
   Then he gives you his number and leaves for Kanto, *"where everything ended for my
   father"*.
 
+<p align="center"><img src="screenshots/silver-league.png" alt="Silver at the entrance of the Indigo Plateau" width="480"></p>
+
+
 ### Team Rocket, a few weeks later
 
 Team Rocket disbanded only weeks ago, when Giovanni lost in Kanto. Now it wants to bring
@@ -186,10 +198,16 @@ Your past in Kanto follows you everywhere:
   a boy with red hair, walking in your shadow, full of anger."* Clair knows you beat her
   cousin Lance.
 - **Bill** thanks you: thanks to you and Celio, the PCs of the three regions are linked.
+
+<p align="center"><img src="screenshots/bill.png" alt="Bill in Ecruteak City" width="480"></p>
+
 - the **President of Silph Co.** opens the new Magnet Train between Goldenrod and
   Saffron, built by his company, and gives you the pass.
 - **Lance** remembers you from the Indigo Plateau: *"I already know how you battle. I
   learned it the hard way."*
+
+<p align="center"><img src="screenshots/lance.png" alt="Lance at the Lake of Rage" width="480"></p>
+
 
 ### The Johto League
 
@@ -257,6 +275,9 @@ Everyone knows who you are:
 - **Norman** has followed your journey from afar and is proud of you. Wally catches his
   first Pokémon with you at his side: *"With a CHAMPION by my side, I wasn't scared at
   all!"*
+
+<p align="center"><img src="screenshots/norman.png" alt="Norman welcomes you to the Petalburg Gym" width="480"></p>
+
 - the **Gym Leaders** know your story, each in their own way.
 - **Steven** understands why you gave up the Kanto title: *"I'd rather search than
   rule, too."*
@@ -284,10 +305,16 @@ to close.
 
 Silver calls you: he has been training in Kanto all this time, and is waiting for you
 at **Mt. Moon**. *"I kept thinking about what LANCE told me… About how I treat my
-POKéMON. I think I finally understand."* After the battle he invites you to the
+POKéMON. I think I finally understand."*
+
+<p align="center"><img src="screenshots/silver-mtmoon.png" alt="Silver waiting for you at Mt. Moon" width="480"></p>
+
+After the battle he invites you to the
 **Dragon's Den**, where you fight side by side, Silver and you, against Lance and Clair.
 His Golbat has become a Crobat, and Lance knows what that means: it only evolves when it
 truly trusts its trainer. *"…I learned it by watching [your name]. …Thanks."*
+
+
 
 From then on Silver waits for you at the Indigo Plateau, for one battle a day.
 
@@ -309,6 +336,9 @@ near Kanto who never loses.
 
 The guard on Route 28 finally lets you through: Mt. Silver is open to Champions of every
 region. At the summit, someone is waiting in silence.
+
+<p align="center"><img src="screenshots/red-summit.png" alt="The summit of Mt. Silver" width="480"></p>
+
 
 Only after this battle do the credits roll.
 
