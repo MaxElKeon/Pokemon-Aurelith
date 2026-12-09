@@ -116,7 +116,10 @@ The whole story, region by region, with screenshots, is in **[STORY.md](STORY.md
 3. Apply the patch to the ROM, for example with the free online tool
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/): choose the ROM, choose
    the `.ups` file and download the patched game.
-4. Play it on any GBA emulator or flash cart.
+4. Play it on the **[mGBA](https://mgba.io/) emulator**.
+
+> ⚠️ **Aurelith only works on mGBA.** It does not run on a real Game Boy Advance
+> (flash carts included), and other emulators are not supported.
 
 The game text is in English. Start a new game with every new test version: saves may
 not be compatible between versions.
@@ -134,6 +137,12 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) to see what to include in a report.
 ---
 
 ## Credits
+
+- **MaxElKeon**: the creative work. The idea, the whole story that ties the three
+  regions together, the characters' new roles and dialogue, the game rules, and
+  playtesting.
+- **Claude** (Anthropic's AI): the technical work. Code, implementation of the story
+  in the game, building and test patches.
 
 Aurelith is a non-profit fan project, not affiliated with Nintendo, Game Freak or The
 Pokémon Company. Pokémon and all related names are trademarks of their respective

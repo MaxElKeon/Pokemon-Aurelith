@@ -33,5 +33,6 @@ body:
   - type: input
     id: emulator
     attributes:
-      label: Emulator or flash cart
-      placeholder: e.g. mGBA 0.10
+      label: mGBA version
+      description: Aurelith only works on the mGBA emulator.
+      placeholder: e.g. mGBA 0.10.3

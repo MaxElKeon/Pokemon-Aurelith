@@ -20,7 +20,7 @@ and include:
 - where you are in the game (region, town or route) and how far into the story;
 - what happened and what you expected to happen;
 - if you can, how to make it happen again, with a screenshot or a save file;
-- the emulator or flash cart you are playing on.
+- the version of mGBA you are playing on (Aurelith only works on mGBA).
 
 ## Suggesting an idea
 
