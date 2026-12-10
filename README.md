@@ -47,8 +47,9 @@ recommended, because it speeds things up a lot: 386 Pokémon are quite a few!
 - **Third-generation mechanics**, without the additions of later games.
 - **The original stories:** FireRed and LeafGreen in Kanto, Gold and Silver in Johto,
   Emerald in Hoenn, tied together by a new common storyline.
-- **24 badges, 8 per region**, with maps, Pokédex and PokéGear that follow the region
-  you are in.
+- **24 badges, 8 per region, all on your Trainer Card:** the 8 badges of the region
+  you are in are on the front of the card, the 16 of the other two regions on the back.
+- **Maps, Pokédex and PokéGear** that follow the region you are in.
 - **Connected regions:** you can walk from Johto to Kanto through the gate between
   Route 26 and Route 22, or take the boat between New Bark Town and Pallet Town.
 - **PC storage shared by all three regions:** your Pokémon follow you everywhere and
@@ -57,6 +58,7 @@ recommended, because it speeds things up a lot: 386 Pokémon are quite a few!
   accept Pokémon caught in their own region, and on the League, only the first time you
   challenge it. In every region you build a new team, without leaving your old
   partners behind for everything else.
+- **The whole Emerald Battle Frontier** as post-game.
 - **Options at the start of a new game** to play like on the third generation:
   third-generation moves, no Fairy type, original abilities.
 

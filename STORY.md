@@ -329,6 +329,11 @@ Viridian City Gym. *"Now we fight together, not for my pride."*
 The Gym Leaders of every region are ready for rematches. In Fuchsia City Koga has left
 his gym to his daughter, **Janine**.
 
+### The Battle Frontier
+
+The whole **Battle Frontier** of Emerald is open: all its facilities and Frontier
+Brains, for the toughest challenges in the game.
+
 ### Red
 
 Red's mother hasn't seen him in months. In Johto, people talk about a boy on a mountain
