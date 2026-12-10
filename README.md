@@ -59,8 +59,11 @@ recommended, because it speeds things up a lot: 386 Pokémon are quite a few!
   challenge it. In every region you build a new team, without leaving your old
   partners behind for everything else.
 - **The whole Emerald Battle Frontier** as post-game.
-- **Options at the start of a new game** to play like on the third generation:
-  third-generation moves, no Fairy type, original abilities.
+- **Settings at the start of a new game**, to play very close to the first three
+  generations or with features of later ones (see below).
+- **A Pokémon that follows you** around the overworld.
+- **Surf by riding your Pokémon:** when you use Surf, you ride the Pokémon that knows
+  the move.
 
 ---
 
@@ -105,6 +108,32 @@ Mt. Silver.
 
 The whole story, region by region, with screenshots, is in **[STORY.md](STORY.md)**
 (spoilers!).
+
+---
+
+## Differences from the original games
+
+### Settings at the start of a new game
+
+Before the adventure begins, a settings menu lets you choose how close to the
+original games you want to play:
+
+- **Movepool:** the moves of the third generation, or those of later generations;
+- **Physical/special split:** off, as on the GBA, or on, as in later games;
+- **Fairy type:** off, or added as in later games;
+- the behaviour of Sturdy, Sitrus Berry and some legendary abilities, original or
+  updated;
+- extras such as reusable TMs, a randomizer, Nuzlocke rules and the difficulty level.
+
+**We recommend keeping the recommended settings, which are the default ones.** They are
+the closest to the third generation: Gen 3 movepool, no Fairy type, original Sturdy and
+Sitrus Berry, original legendary abilities.
+
+### Features inherited from Pokémon Heart & Soul
+
+- **Following Pokémon:** the first Pokémon in your party walks behind you.
+- **Riding your Pokémon on Surf:** you ride the Pokémon that uses the move, instead
+  of the generic sprite.
 
 ---
 
