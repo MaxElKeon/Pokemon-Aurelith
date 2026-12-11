@@ -15,6 +15,7 @@ It is also for everyone who **never managed to complete the Pokédex**: in Aurel
 
 **[⬇️ Download the latest version](https://github.com/MaxElKeon/Pokemon-Aurelith/releases/latest)** ·
 **[📖 The story](STORY.md)** ·
+**[📋 Where to find every Pokémon](guide/README.md)** (spoilers!) ·
 **[🐞 Report a bug](https://github.com/MaxElKeon/Pokemon-Aurelith/issues/new/choose)**
 
 <p align="center">
