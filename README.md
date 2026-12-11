@@ -119,7 +119,8 @@ Before the adventure begins, a settings menu lets you choose how close to the
 original games you want to play:
 
 - **Movepool:** the moves of the third generation, or those of later generations;
-- **Physical/special split:** off, as on the GBA, or on, as in later games;
+- **Physical/special split:** on, as from the fourth generation, or off, as on the
+  GBA;
 - **Fairy type:** off, or added as in later games;
 - the behaviour of Sturdy, Sitrus Berry and some legendary abilities, original or
   updated;
@@ -128,6 +129,18 @@ original games you want to play:
 **We recommend keeping the recommended settings, which are the default ones.** They are
 the closest to the third generation: Gen 3 movepool, no Fairy type, original Sturdy and
 Sitrus Berry, original legendary abilities.
+
+The one exception is the **physical/special split, which is on by default**, as in the
+fourth generation: each move is physical or special on its own, not according to its
+type. The game's creator chose it because it makes battles easier to understand and
+avoids confusion.
+
+### Move details in battle
+
+During a battle you can check a move before using it: press **START** on the move
+selection screen to see its type, category (physical, special or status), power,
+accuracy and description. The PP box also shows how effective the move is against the
+opponent.
 
 ### Features inherited from Pokémon Heart & Soul
 
