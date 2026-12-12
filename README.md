@@ -1,5 +1,9 @@
 # Pokémon Aurelith
 
+<p align="center">
+  <img src="screenshots/title-screen.gif" alt="Title screen: Ho-Oh with rainbow wings behind the Pokémon Aurelith logo" width="480">
+</p>
+
 **Kanto, Johto and Hoenn in one adventure for the Game Boy Advance.**
 
 Pokémon Aurelith is a GBA ROM hack for everyone who grew up with the first three
