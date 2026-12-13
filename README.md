@@ -196,7 +196,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) to see what to include in a report.
 ## Credits
 
 - **MaxElKeon**: the creative work. The idea, the whole story that ties the three
-  regions together, the characters' new roles and dialogue, the game rules, and
+  regions together, the characters' new roles and dialogue, the game rules, the pixel
+  art (the whole intro and title screen, and other graphics in the game), and
   playtesting.
 - **Claude** (Anthropic's AI): the technical work. Code, implementation of the story
   in the game, building and test patches.

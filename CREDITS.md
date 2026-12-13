@@ -7,7 +7,8 @@ The work on Aurelith is split in two:
 - **MaxElKeon** ([@MaxElKeon](https://github.com/MaxElKeon)): **all the creative
   work**. The idea of the game, the whole story that ties Kanto, Johto and Hoenn
   together, the new roles of the characters and their dialogue, the game rules, the
-  name and the project direction, and playtesting.
+  name and the project direction, the **pixel art** (the whole intro and title screen,
+  with Ho-Oh and the Aurelith logo, and other graphics in the game), and playtesting.
 - **Claude** (Anthropic's AI): **all the technical work**. The code, the
   implementation of the story and the rules in the game, building the ROM and the
   test patches, and automated testing.
