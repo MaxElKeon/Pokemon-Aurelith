@@ -7,7 +7,8 @@
 **Kanto, Johto and Hoenn in one adventure for the Game Boy Advance.**
 
 Pokémon Aurelith is a GBA ROM hack for everyone who grew up with the first three
-generations of Pokémon and would love to play them again the way they remember them.
+generations of Pokémon and would love to replay those first chapters, the stories of
+Kanto, Johto and Hoenn, the way they remember them.
 Over the years the series has added many new features; Aurelith goes back to the
 origins, with the original Pokémon and the mechanics of the Game Boy Advance era.
 
@@ -36,6 +37,12 @@ Anyone who played Red and Blue, Gold and Silver, and Ruby, Sapphire and Emerald
 remembers a Pokémon made of a few clear rules, 386 creatures and three regions to
 explore. Aurelith was born to go back there: no Pokémon beyond the third generation,
 just the three regions of the GBA era joined in a single save file.
+
+It is a game for **replaying**, not for discovering. You will walk the same routes,
+meet the same characters and live the same stories as back then, this time as a
+single journey. If you are looking for something completely new and never seen before,
+Aurelith will disappoint you; if you want to go back to Kanto, Johto and Hoenn, this is
+the game for you.
 
 Back then, completing the Pokédex meant owning several cartridges and having a friend
 with a link cable. Here every species can be found in one game. Trading is still
@@ -76,7 +83,8 @@ recommended, because it speeds things up a lot: 386 Pokémon are quite a few!
 
 The plot follows the three original games very closely. If you know FireRed, Gold and
 Silver, and Emerald, you will find the same places, the same rivals and the same
-events. **Don't expect the story to be turned upside down.**
+events: the point is to relive them, so **don't expect the story to be turned upside
+down.**
 
 What is new is a **common storyline** that ties the three regions into one story.
 
