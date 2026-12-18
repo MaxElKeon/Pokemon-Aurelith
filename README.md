@@ -155,11 +155,8 @@ selection screen to see its type, category (physical, special or status), power,
 accuracy and description. The PP box also shows how effective the move is against the
 opponent.
 
-### Features inherited from Pokémon Heart & Soul
-
-- **Following Pokémon:** the first Pokémon in your party walks behind you.
-- **Riding your Pokémon on Surf:** you ride the Pokémon that uses the move, instead
-  of the generic sprite.
+This feature, like the following Pokémon and Surf riding, comes from Pokémon Heart &
+Soul.
 
 ---
 
