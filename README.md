@@ -210,9 +210,10 @@ The game is built on open-source community projects, whom we thank:
 
 - [pret's **pokeemerald**](https://github.com/pret/pokeemerald), the decompilation of
   Pokémon Emerald;
-- [RHH's **pokeemerald-expansion**](https://github.com/rh-hideout/pokeemerald-expansion);
+- [RHH's **pokeemerald-expansion** 1.15.2](https://github.com/rh-hideout/pokeemerald-expansion);
 - [resetes12's **Modern Emerald**](https://github.com/resetes12/pokeemerald);
-- **pokemonHnS-expansion** (Pokémon Heart & Soul), the source of the Johto region and
-  its story.
+- [**Pokémon Heart & Soul** 2.0.6](https://github.com/PokemonHnS-Development/pokemonHnS)
+  (pokemonHnS-expansion), the source of the Johto region and its story, the settings
+  menu, the following Pokémon, Surf riding, the PokéGear and much more.
 
 The full list is in [CREDITS.md](CREDITS.md).

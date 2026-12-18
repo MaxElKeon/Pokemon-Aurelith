@@ -22,7 +22,46 @@ Aurelith is built on the work of open-source community projects:
 - [resetes12's **Modern Emerald**](https://github.com/resetes12/pokeemerald);
 - **pokemonHnS-expansion** (Pokémon Heart & Soul), the source of the Johto region and its story.
 
-The people listed below contributed to these projects, **not to Aurelith**. They are
+## Versions used
+
+- Based off RHH's **pokeemerald-expansion 1.15.2**: https://github.com/rh-hideout/pokeemerald-expansion/
+- Based off **Pokémon Heart & Soul 2.0.6** (pokemonHnS-expansion): https://github.com/PokemonHnS-Development/pokemonHnS
+- Which in turn is built on pret's **pokeemerald** and resetes12's **Modern Emerald**.
+
+## What Aurelith takes from Pokémon Heart & Soul
+
+Aurelith reuses, with the permission that Heart & Soul gives to anyone who wants to make
+their own version of it, the whole **Johto region** and its story, the **settings menu**
+at the start of a new game, the **following Pokémon**, **riding your Pokémon on Surf**,
+the **PokéGear** and many other features and assets. All the credit for them goes to the
+Heart & Soul team and to the authors listed below.
+
+## Pokémon Heart & Soul credits
+
+This is the full chain of credits of Pokémon Heart & Soul, as listed in its in-game
+credits and on its [credits page](https://pokemonhns-development.github.io/pokehns-expansion-documentation/credits.html).
+
+- **Lead developer:** LIL DILL
+- **Developers:** TixoRebel, InfiniteBacon42, Exclsior, Phantonomy, DaniRainbow, Resetes,
+  Jozuno, leob0505, Skeletonkey36, MearaTheDigger, Grintoul
+- **Sprites:** Cesare CBass, AveonTrainer, PurpleZaffre, BatimaTheBat, ShinyDragonHunter,
+  Tamamushi Erika, Beliot419, shiningstar5022, Nettorizo
+- **Surfing Pokémon:** slawter666, wally-217
+- **Tilesets:** Crystal Advance - Kertra, Ekat99, TheDeadHeroAlistair, Johto Redrawn Team,
+  zatavares852, lbsbezerra, WesleyFG, Kalarie
+- **Maps:** Crystal Advance - Kertra, Fire Gold - blackfragrant, SkidMarc25
+- **Gameplay and dialogue:** Crystal Legacy - TSP
+- **Engine:** pokeemerald - Pret, Modern Emerald - Resetes12, pokeemerald-expansion - RHH
+- **Special thanks:** Pinny
+
+<details>
+<summary><b>Heart & Soul playtesters</b> (click to expand)</summary>
+
+MearaTheDigger, Kingofrocks, Ferropexola, Brick, Scarred-Healer13, ShigyNinja, Liquid Justice, aktatertot, Faintful, piobrando, Shortino, Chronotakular, NoVa x CerberuS, Czarwardy, Casper, TeggyDave, HenryChess, Inner Rhymes, Astralaria, GPie, BillyNaing, Penkachu, Emma M, Marzi, leob0505, Sayu, KinoKuma, BlackBelt Jiraiya, RavePossum, andyshrew, nettletOn, tasty, BasedTuxedoMask, Johnna, GoodVibez420, Dante, Bee, stingrayanne, Dragon121, Goldy, Bando Calrissian, JonTheMoron, l1ghtt, blandsoup, Boxer, CodyCrankZ, d3n_ar, Dan, darkblue29, devoobin, Doodles, dude, Elli, Galaxy, headlocker03, irongold125, Joey, JoseTheAlolachu, jpx95, Juskut, KevinK_23, Kigga, lema, Levi, Mayu, MG2123, Mister Fox, Moonglowsnow, ninjaawsome21, Pwapy, SatoXian, senko, skizofenic, Snorlaxe, Tom, tailoredfiend, tavares1607, tfergii88, The Supreme King, TheRatKing335, Tim, TJ, ToxicNights, Ubly, Westrah, wise_hummingbird, YuEatMaRice, ZenGarden550, Zero
+
+</details>
+
+The people listed in this page contributed to these projects, **not to Aurelith**. They are
 not responsible for this game and do not necessarily endorse it. We remember and thank
 them for the work that made it possible.
 
