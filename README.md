@@ -66,6 +66,8 @@ recommended, because it speeds things up a lot: 386 Pokémon are quite a few!
 - **24 badges, 8 per region, all on your Trainer Card:** the 8 badges of the region
   you are in are on the front of the card, the 16 of the other two regions on the back.
 - **Maps, Pokédex and PokéGear** that follow the region you are in.
+- **A world map:** press SELECT on the PokéGear map or the Fly map to see Johto, Kanto,
+  Hoenn and the Sevii Islands on one screen.
 - **Connected regions:** you can walk from Johto to Kanto through the gate between
   Route 26 and Route 22, or take the boat between New Bark Town and Pallet Town.
 - **PC storage shared by all three regions:** your Pokémon follow you everywhere and
