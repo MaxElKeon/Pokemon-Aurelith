@@ -29,6 +29,10 @@ It is also for everyone who **never managed to complete the Pokédex**: in Aurel
   <img src="screenshots/reporters-1.png" alt="Reporters waiting for you in Littleroot Town" width="32%">
 </p>
 
+<p align="center">
+  <img src="screenshots/world-map.gif" alt="World map with Johto, Kanto, Hoenn and the Sevii Islands on one screen; a blinking gold dot shows where you are" width="480">
+</p>
+
 ---
 
 ## Why this game
