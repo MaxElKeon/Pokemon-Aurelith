@@ -4,9 +4,9 @@
 > in New Bark Town to the summit of Mt. Silver. Each chapter is closed: open only the
 > ones you want to read.
 
-Aurelith follows the original games closely: FireRed in Kanto, Gold and Silver in Johto,
-Emerald in Hoenn. This page does not retell them. It only covers the **key moments**,
-the ones that are new or that tie the three regions into one story.
+Aurelith follows the original games closely: FireRed in Kanto, HeartGold and SoulSilver
+in Johto, Emerald in Hoenn. This page does not retell them. It only covers the **key
+moments**, the ones that are new or that tie the three regions into one story.
 
 The three adventures take place **a few weeks apart**, not three years. Team Rocket,
 the professors, the rivals and the Gym Leaders remember what you did in the region
@@ -89,11 +89,16 @@ by step, a real trainer:
 
 ### Side by side at Silph Co.
 
+<p align="center"><img src="screenshots/silph-tag-battle.png" alt="You and Red against Giovanni and Archer" width="480"></p>
+
 On the 11th floor of Silph Co. Red is waiting for you. He has already lost to Giovanni
 once, but this time he is not alone. You enter together for a **double battle: you and
 Red against Giovanni and Archer**, the Rocket executive who will lead Team Rocket in
 Johto. After the defeat Archer warns Giovanni that Team Rocket is bigger than Kanto, and
 that its people are ready elsewhere.
+
+Outside, a new building is going up: the station of a train that will one day
+link Saffron City to Johto.
 
 ### The Viridian Gym and a red-haired boy
 
@@ -120,7 +125,10 @@ Johto to continue the research. Blue rubs his hands, because Red is on his way, 
 doesn't understand why you are smiling. Prof. Oak does: *you really believe in that
 boy*.
 
-Your team still enters the Hall of Fame. No credits roll: you wake up at home.
+<p align="center"><img src="screenshots/title-given-up.png" alt="Prof. Oak in the Hall of Fame: You gave the title back to Blue" width="480"></p>
+
+Your team still enters the Hall of Fame: *"You gave the title back to BLUE… but this
+record is yours, and nobody can take it away."* No credits roll: you wake up at home.
 
 </details>
 
@@ -145,6 +153,8 @@ without it you couldn't reach your Pokémon from Johto. In the Rocket Warehouse 
 Island the two executives are **Archer** and **Ariana**. *"You again?! First SILPH CO., and
 now here…"* Defeated, Archer sees Giovanni's badge and understands that Team Rocket
 really was disbanded. *"Our people are waiting in Johto."*
+
+<p align="center"><img src="screenshots/archer-five-island.png" alt="Archer at the Rocket Warehouse: Giovanni would never give up!" width="480"></p>
 
 With the PCs linked, Elm calls you back. He puts your Kanto team in the PC, explains the
 new rule of the Johto gyms, and lets you choose a Johto starter.
@@ -201,8 +211,15 @@ Your past in Kanto follows you everywhere:
 
 <p align="center"><img src="screenshots/bill.png" alt="Bill in Ecruteak City" width="480"></p>
 
-- the **President of Silph Co.** opens the new Magnet Train between Goldenrod and
-  Saffron, built by his company, and gives you the pass.
+- the **President of Silph Co.** is in Goldenrod City to open the Magnet Train, built by
+  his company. *"You saved my company in SAFFRON, and now you're protecting JOHTO too."* He
+  gives you the pass, and the station you saw under construction in Saffron City is open.
+
+<p align="center">
+  <img src="screenshots/magnet-train-president.png" alt="The President of Silph Co. in the Goldenrod station" width="49%">
+  <img src="screenshots/saffron-station.png" alt="The Magnet Train station in Saffron City" width="49%">
+</p>
+
 - **Lance** remembers you from the Indigo Plateau: *"I already know how you battle. I
   learned it the hard way."*
 
@@ -301,33 +318,93 @@ mine!"*. Beat them and the Champion, and you have won the League of every region
 With the Hoenn title the last doors open, and the stories of Kanto and Johto come back
 to close.
 
+### Dad's gift
+
+<p align="center"><img src="screenshots/norman-vs-seeker.png" alt="Norman gives you the Vs. Seeker at home in Littleroot Town" width="480"></p>
+
+At home your father is waiting with two pieces of news and a present. Two ships are ready:
+the **S.S. Tidal** in Hoenn and the **S.S. Aqua** in Olivine City. The present is the
+**Vs. Seeker**, which lets you battle again 177 trainers met in the three regions. *"GYM
+LEADERS are different. They'll call you when they're ready. And yes, that includes me!"*
+
 ### Silver
 
-Silver calls you: he has been training in Kanto all this time, and is waiting for you
-at **Mt. Moon**. *"I kept thinking about what LANCE told me… About how I treat my
-POKéMON. I think I finally understand."*
+On your first trip on the S.S. Tidal the PokéGear rings. It's Silver: he has been training
+in Kanto all this time, and is waiting for you at **Mt. Moon**. *"I kept thinking about
+what LANCE told me… About how I treat my POKéMON. I think I finally understand."*
 
 <p align="center"><img src="screenshots/silver-mtmoon.png" alt="Silver waiting for you at Mt. Moon" width="480"></p>
 
-After the battle he invites you to the
-**Dragon's Den**, where you fight side by side, Silver and you, against Lance and Clair.
-His Golbat has become a Crobat, and Lance knows what that means: it only evolves when it
-truly trusts its trainer. *"…I learned it by watching [your name]. …Thanks."*
+After the battle he leaves for the **Dragon's Den**. When you join him there, Lance and
+Clair arrive too, and want to see what you can do. It is a **double battle, you and Silver
+against Lance and Clair**.
 
+<p align="center">
+  <img src="screenshots/dragons-den.png" alt="You and Silver against Lance and Clair in the Dragon's Den" width="49%">
+  <img src="screenshots/crobat.png" alt="Silver's Golbat evolves into Crobat in front of everyone" width="49%">
+</p>
 
+As soon as it is over, in front of everyone, Silver's Golbat evolves into **Crobat**.
+
+> *"SILVER… Your CROBAT."*  
+> *"GOLBAT only evolves when it truly trusts its TRAINER."*  
+> *"You've changed."*  
+> *"…I learned it by watching [your name]."*  
+> *"…Thanks."*
 
 From then on Silver waits for you at the Indigo Plateau, for one battle a day.
 
 ### Blue
 
-Blue is found on the shore of Cinnabar Island. After losing to Red he left everything
-and travelled, thinking about how he had treated his Pokémon. Now he will lead the
-Viridian City Gym. *"Now we fight together, not for my pride."*
+<p align="center">
+  <img src="screenshots/blue-cinnabar.png" alt="Blue on the shore of Cinnabar Island: I will be its Leader" width="49%">
+  <img src="screenshots/blue-gym.png" alt="Blue in the Viridian Gym" width="49%">
+</p>
 
-### The Gyms of Kanto and Johto
+Blue is on the shore of Cinnabar Island, looking at the sea. After losing to Red he left
+everything and travelled, thinking about how he had treated his Pokémon. The Viridian City
+Gym has had no Leader since Giovanni left: it will be him. *"Now we fight together, not for
+my pride."*
 
-The Gym Leaders of every region are ready for rematches. In Fuchsia City Koga has left
-his gym to his daughter, **Janine**.
+### Giovanni
+
+Behind the waterfall of **Tohjo Falls** there is an empty room, with a radio whose battery
+is dead. *"Someone must have lived here alone, not so long ago…"* Kurt has a hint for those
+who have met Celebi: walk with it, and a forgotten place may show you its past.
+
+Go back with Celebi at your side and time rewinds to the day Team Rocket took the Radio
+Tower. Giovanni is there, alone, listening to his people calling him.
+
+<p align="center"><img src="screenshots/giovanni-tohjo.png" alt="Celebi takes you back in time to Giovanni, at Tohjo Falls" width="480"></p>
+
+> *"They just said there is a kid in the RADIO TOWER. I knew at once who it had to be. And
+> yet you are right here."*
+
+You beat him one last time, and he turns off the radio. That is why nobody ever came to
+Goldenrod City: *"If I went back now, I would only make them lose everything again."*
+
+Before leaving he thinks of a boy with red hair, waiting outside the Viridian Gym:
+
+> *"I walked right past him. I didn't even look at him."*  
+> *"Of all my defeats, that is the only one I regret."*
+
+### The S.S. Aqua
+
+<p align="center">
+  <img src="screenshots/ss-aqua-captain.png" alt="A little girl asks the captain of the S.S. Aqua to play with her" width="49%">
+  <img src="screenshots/ss-aqua.png" alt="The S.S. Aqua in Vermilion City" width="49%">
+</p>
+
+The great ship of Olivine City leaves on her maiden voyage with you on board: 23 trainers,
+a sailor asleep on duty, and a grandfather looking for his granddaughter, who is busy
+wearing out the captain. *"A winner of three LEAGUES on my maiden voyage! What an honor!"*
+At the end you step off in Vermilion City, and from then on the ship sails back and forth
+between the two ports.
+
+### The Gyms of the three regions
+
+All 24 Gym Leaders train for a rematch, and call you when they are ready. In Fuchsia City
+Koga has left his gym to his daughter, **Janine**.
 
 ### The Battle Frontier
 
@@ -339,12 +416,39 @@ Brains, for the toughest challenges in the game.
 Red's mother hasn't seen him in months. In Johto, people talk about a boy on a mountain
 near Kanto who never loses.
 
-The guard on Route 28 finally lets you through: Mt. Silver is open to Champions of every
-region. At the summit, someone is waiting in silence.
+The guard at the gate to Route 28 finally lets you through: Mt. Silver is open to Champions
+of every region. At the summit, someone is waiting in silence.
 
 <p align="center"><img src="screenshots/red-summit.png" alt="The summit of Mt. Silver" width="480"></p>
 
-
 Only after this battle do the credits roll.
+
+</details>
+
+---
+
+## The rarest Pokémon
+
+<details>
+<summary><b>Open the chapter</b></summary>
+
+Four mythical Pokémon once needed special events outside the game. In Aurelith each has its
+own story, and you can find them all on your own.
+
+- **Mew.** Show Prof. Oak a Kanto Pokédex with all the other 150 Pokémon caught, and he will
+  give you the Old Sea Map, taken from Team Rocket.
+- **Celebi.** Under the Ruins of Alph lies the GS Ball. Kurt knows what to do with it, and
+  the shrine of Ilex Forest is waiting.
+- **Deoxys.** After the Hoenn League, a scientist at the Mossdeep Space Center gives you the
+  Aurora Ticket.
+- **Jirachi.** It is the last one. When only Jirachi is missing from your Pokédex, Prof.
+  Birch calls: the **Millennium Comet** is passing over Hoenn. For seven days, real days,
+  something hides in the white rocks of Mossdeep City. For the first six it only wants to
+  play. On the seventh, you can make your wish.
+
+<p align="center"><img src="screenshots/jirachi-rock.png" alt="A white rock is glowing faintly in Mossdeep City" width="480"></p>
+
+The professors have a surprise too: show Oak, Elm or Birch the three legendary Pokémon of
+their region, and they give you the Egg of a starter you didn't choose.
 
 </details>
