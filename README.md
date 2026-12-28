@@ -260,8 +260,8 @@ down.** The new scenes, region by region and with many more pictures, are in
 
 ## Settings at the start of a new game
 
-The game asks if you want to play with the recommended settings. If you say no, you can
-change them one by one:
+The game asks which settings you want to play with. Choose RECOMMENDED to start right away,
+or CUSTOM to change them one by one:
 
 | Setting | Recommended | Alternative |
 |---|---|---|
