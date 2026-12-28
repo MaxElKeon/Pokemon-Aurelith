@@ -99,7 +99,12 @@ There is more [below](#the-story-in-short) and, with spoilers, in [STORY.md](STO
 
 ### All 386 Pokémon, without trading
 
-- **Only the Pokémon of the first three generations**, with the same numbering as Emerald.
+- **Only the Pokémon and forms of the first three generations**, with the same numbering as
+  Emerald. **What came later is not in the game:**
+  - **Battle mechanics:** Mega Evolution, Primal Reversion, Z-Moves, Dynamax, Gigantamax and
+    Terastallization.
+  - **Pokémon:** regional forms, convergent species, Paradox Pokémon and the evolutions that
+    older Pokémon received later.
 - **Every one of them can be caught in single player:** the exclusives of LeafGreen, Ruby
   and Sapphire are back in the wild, and there is a way to get all nine starters.
 - **Mew, Celebi, Jirachi and Deoxys** each have their own event inside the game, with no
@@ -155,7 +160,7 @@ move for battles only.
 ### After the last League
 
 - **All 24 Gym Leaders want a rematch.** They call you on the PokéGear when they are ready,
-  with stronger teams. Blue leads the Viridian Gym, and Janine the one in Fuchsia.
+  with stronger teams. The Kanto gyms left without a Leader have a new one.
 - **The Vs. Seeker works in all three regions.** Your father gives it to you, and
   **177 trainers** met along the way can be challenged again, each with their strongest
   team.
@@ -236,8 +241,8 @@ region. Prof. Elm suggests you.
    scared of everything, and together you bring down Team Rocket.
 2. **Johto.** You start again from home with a new partner. Team Rocket wants its boss
    back, and a red-haired boy, **Silver**, hasn't forgotten your face.
-3. **Hoenn.** Your father is **Norman**, the new Petalburg City Gym Leader. You move to
-   Littleroot Town, and you are already famous.
+3. **Hoenn.** Your father is an important figure in Hoenn, and the whole family moves there.
+   When you arrive, you are already famous.
 
 After the last League the open stories come to an end, one by one.
 
