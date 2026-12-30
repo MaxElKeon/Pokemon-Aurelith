@@ -176,6 +176,14 @@ move for battles only.
 
 ### Many smaller things
 
+- **A new trick for the Acro Bike.** Hold B to ride on the back wheel, as in Emerald, or hold
+  A while you are riding to brake on the front wheel. The sprites of both tricks were drawn
+  for this game.
+
+<p align="center">
+  <img src="screenshots/acro-bike.gif" alt="Gold does a wheelie on the Acro Bike in front of the bike shop in Mauville City, then comes back and brakes on the front wheel" width="480">
+</p>
+
 - **One PokéGear for the whole journey**, with a portrait for every contact.
 - **Place-name signs in Emerald style** in every region.
 - **Kanto as you remember it:** the Safari Zone with bait and rocks, the in-game trades,
