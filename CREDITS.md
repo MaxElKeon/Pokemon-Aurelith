@@ -38,6 +38,24 @@ at the start of a new game, the **following Pokémon**, **riding your Pokémon o
 the **PokéGear** and many other features and assets. All the credit for them goes to the
 Heart & Soul team and to the authors listed below.
 
+## Battle backgrounds
+
+Aurelith's new battle backgrounds use artwork shared by these artists, with colours,
+platforms and touch-ups adapted to the game:
+
+- **LibertyTwins** and the artists of their collection: princess-phoenix, carchagui,
+  aveontrainer, WesleyFG, kWharever, worldslayer608, knizz;
+- **CDRX73**;
+- **Arnie** and **Leob0505**, from
+  [Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo);
+- **Complete Fire Red Upgrade** and CFRU-expansion;
+- platforms: **PurrfectDoodle** (Eva), **Zatsu** and **Guille**, **RavePossum**, **Ruki**
+  and Arnie, from
+  [pokehns-expansion-plus](https://github.com/Marcogn/pokehns-expansion-plus).
+
+They shared their artwork with the community. They are not responsible for Aurelith and do
+not necessarily endorse it. Thank you!
+
 ## Pokémon Heart & Soul credits
 
 This is the full chain of credits of Pokémon Heart & Soul, as listed in its in-game
