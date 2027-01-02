@@ -177,11 +177,11 @@ move for battles only.
 ### Many smaller things
 
 - **A new trick for the Acro Bike.** Hold B to ride on the back wheel, as in Emerald, or hold
-  A while you are riding to brake on the front wheel. The sprites of both tricks were drawn
-  for this game.
+  A while you are riding to brake on the front wheel. The sprites of both tricks, for Gold
+  and for Crystal, were drawn for this game.
 
 <p align="center">
-  <img src="screenshots/acro-bike.gif" alt="Gold does a wheelie on the Acro Bike in front of the bike shop in Mauville City, then comes back and brakes on the front wheel" width="480">
+  <img src="screenshots/acro-bike.gif" alt="Gold and Crystal, side by side on the same path in front of the bike shop in Mauville City: a wheelie on the Acro Bike, then back and a stop on the front wheel" width="98%">
 </p>
 
 - **One PokéGear for the whole journey**, with a portrait for every contact.
@@ -320,8 +320,9 @@ Found a bug, or have an idea? Open a
 
 - **MaxElKeon**: the creative work. The idea, the whole story that ties the three
   regions together, the characters' new roles and dialogue, the game rules, the pixel
-  art (the whole intro and title screen, the Saffron station and other graphics in the
-  game), and playtesting.
+  art (the whole intro and title screen, the Saffron station, the Acro Bike and plant
+  watering animations of Gold and Crystal, and other graphics in the game), and
+  playtesting.
 - **Claude** (Anthropic's AI): the technical work. Code, implementation of the story
   in the game, building and test patches.
 
